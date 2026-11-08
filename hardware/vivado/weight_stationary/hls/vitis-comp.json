@@ -1,0 +1,12 @@
+{
+  "name": "weight_stationary",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "WX_64x64"
+  },
+  "template": "empty_hls_component"
+}

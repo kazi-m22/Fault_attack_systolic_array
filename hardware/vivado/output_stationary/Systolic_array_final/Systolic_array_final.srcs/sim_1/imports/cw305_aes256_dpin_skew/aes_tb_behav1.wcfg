@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="aes_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="aes_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="14,000.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="16,480.001 ns"></ZoomEndTime>
+      <Cursor1Time time="7,035.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="153"></NameColumnWidth>
+      <ValueColumnWidth column_width="179"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="17" />
+   <wave_markers>
+      <marker time="9855000" label="" />
+   </wave_markers>
+   <wvobject fp_name="/aes_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/load_i" type="logic">
+      <obj_property name="ElementShortName">load_i</obj_property>
+      <obj_property name="ObjectShortName">load_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/key_i" type="array">
+      <obj_property name="ElementShortName">key_i[255:0]</obj_property>
+      <obj_property name="ObjectShortName">key_i[255:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/data_i" type="array">
+      <obj_property name="ElementShortName">data_i[127:0]</obj_property>
+      <obj_property name="ObjectShortName">data_i[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/size_i" type="array">
+      <obj_property name="ElementShortName">size_i[1:0]</obj_property>
+      <obj_property name="ObjectShortName">size_i[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/dec_i" type="logic">
+      <obj_property name="ElementShortName">dec_i</obj_property>
+      <obj_property name="ObjectShortName">dec_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/data_o" type="array">
+      <obj_property name="ElementShortName">data_o[127:0]</obj_property>
+      <obj_property name="ObjectShortName">data_o[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/busy_o" type="logic">
+      <obj_property name="ElementShortName">busy_o</obj_property>
+      <obj_property name="ObjectShortName">busy_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/data_o1" type="logic">
+      <obj_property name="ElementShortName">data_o1</obj_property>
+      <obj_property name="ObjectShortName">data_o1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/data_o2" type="logic">
+      <obj_property name="ElementShortName">data_o2</obj_property>
+      <obj_property name="ObjectShortName">data_o2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/clk_counter" type="array">
+      <obj_property name="ElementShortName">clk_counter[31:0]</obj_property>
+      <obj_property name="ObjectShortName">clk_counter[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/uut/lfsr_100_out" type="array">
+      <obj_property name="ElementShortName">lfsr_100_out[99:0]</obj_property>
+      <obj_property name="ObjectShortName">lfsr_100_out[99:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/uut/lfsr_100_out[0]" type="logic">
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/uut/lfsr_100_out[4]" type="logic">
+      <obj_property name="ElementShortName">[4]</obj_property>
+      <obj_property name="ObjectShortName">[4]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/uut/lfsr_100_out[8]" type="logic">
+      <obj_property name="ElementShortName">[8]</obj_property>
+      <obj_property name="ObjectShortName">[8]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/aes_tb/uut/lfsr_100_out[12]" type="logic">
+      <obj_property name="ElementShortName">[12]</obj_property>
+      <obj_property name="ObjectShortName">[12]</obj_property>
+   </wvobject>
+</wave_config>

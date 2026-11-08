@@ -1,0 +1,26 @@
+vlib work
+vlib riviera
+
+vlib riviera/xil_defaultlib
+
+vmap xil_defaultlib riviera/xil_defaultlib
+
+vlog -work xil_defaultlib  -v2k5 \
+"../../../ipstatic/hdl/verilog/systolic_4x4_flow_control_loop_pipe_sequential_init.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_localA_V_RAM_AUTO_1R1W.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_localC_V_RAM_AUTO_1R1W.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_mac_muladd_8s_8s_32s_32_4_1.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_mux_647_8_1_1.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_mux_647_32_1_1.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_systolic_4x4_Pipeline_VITIS_LOOP_43_1_VITIS_LOOP_45_2.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_systolic_4x4_Pipeline_VITIS_LOOP_59_3_VITIS_LOOP_61_4.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_systolic_4x4_Pipeline_VITIS_LOOP_75_5_VITIS_LOOP_77_6.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_systolic_4x4_Pipeline_VITIS_LOOP_91_7_VITIS_LOOP_93_8.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4_systolic_4x4_Pipeline_VITIS_LOOP_113_10_VITIS_LOOP_115_11.v" \
+"../../../ipstatic/hdl/verilog/systolic_4x4.v" \
+"../../../ip/systolic_4x4_0/sim/systolic_4x4_0.v" \
+
+
+vlog -work xil_defaultlib \
+"glbl.v"
+

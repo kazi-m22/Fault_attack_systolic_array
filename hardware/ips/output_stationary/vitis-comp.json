@@ -1,0 +1,12 @@
+{
+  "name": "os_systolic_array",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "systolic_array_64x64"
+  },
+  "template": "empty_hls_component"
+}
